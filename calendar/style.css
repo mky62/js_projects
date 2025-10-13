@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+    
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+    background: #cf346f;
+    background: linear-gradient(207deg, rgba(207, 52, 111, 1) 0%, rgba(121, 46, 9, 1) 35%, rgba(3, 130, 156, 1) 100%);
+    justify-content: center;
+    align-items: center;
+    display: grid;
+}
+#box
+{
+    width: 400px;
+    height: 300px;
+    background: rgb(0, 0, 0);
+    border-radius: 10%;
+    display: flex;
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+}
+#left
+{
+    width: 50%;
+    height: 100%;
+    background: rgb(94, 23, 23);
+    
+}
+#right
+{
+    width: 50%;
+    height: 100%;
+    background: rgb(32, 194, 108);         
+   
+}
+#naam
+{
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 40px;
+    letter-spacing: 2px;
+    
+}
+#day
+{
+    position: absolute;
+    top: 20%;
+    left:10%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 80px;
+    letter-spacing: 2px;
+}
+
+#week
+{
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translate(-50%, 30%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 2.2em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    
+}
+#month{
+
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(10%, 20%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 2.5em;
+    font-weight: 550;
+    letter-spacing: 2px;
+    
+}
+#year
+{
+    position: absolute;
+     top: 50%;
+    left: 50%;
+    transform: translate(40%, 20%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 2.5em;
+    font-weight: 550;
+    letter-spacing: 2px;
+    
+}

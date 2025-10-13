@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+/* MAIN CONTAINER */
+#plaform {
+  height: 100%;
+  width: 100%;
+  background-image: url("https://images.unsplash.com/photo-1760132562597-dd9c467cd9cf?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=3132");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+}
+
+/* HEADING */
+#content h2 {
+  font-size: 100px;
+  position: relative;
+  color: white;
+  padding: 10px 20px;
+  text-shadow: 10px 2px 10px rgba(36, 244, 8, 0.5);
+}
+
+/* COUNT NUMBER */
+#count {
+  font-size: 150px;
+  margin: 50px;
+  color: rgb(11, 196, 1);
+  text-shadow: 10px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* INCREMENT BUTTON */
+#hissab {
+  padding: 15px 30px;
+  font-size: 30px;
+  background-color: rgb(11, 196, 1);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  transition: background-color 0.3s ease;
+}
+
+#hissab:hover {
+  background-color: rgb(7, 134, 1);
+}
+
+
+/* RESET ICON */
+#reset_div img {
+  height: 35px;
+  width: 35px;
+  filter: brightness(0) invert(1); /* makes icon white */
+}
+#buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    gap: 20px;
+
+}

@@ -1,11 +1,195 @@
-*{
-    width: 100%;
-    height: 100%;
-    margin: 0;
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-body{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: #2c3e50;
+
+html, body {
+  height: 100vh;      /* full viewport height */
+  overflow: hidden;   /* lock scroll */
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN CONTAINER */
+.box {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+/* LEFT SIDE - CLOCK */
+.b1 {
+  width: 51%;
+  height: 100%;
+  background-color: rgb(2, 2, 130);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* CLOCK STYLING */
+.clock {
+  width: 400px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url(/assests/clock.png);
+  background-size: cover;
+  position: relative;
+}
+
+.clock::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 15px;
+  height: 15px;
+  background-color: rgb(0, 0, 0);
+  border-radius: 50%;
+  z-index: 1000;
+}
+
+/* CLOCK HAND CONTAINERS */
+.clock .hour,
+.clock .min,
+.clock .sec {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Circle sizes */
+.clock .hour,
+.hr { width: 160px; height: 160px; }
+.clock .min,
+.mn { width: 190px; height: 190px; }
+.clock .sec,
+.sc { width: 230px; height: 230px; }
+
+/* HANDS */
+.hr, .mn, .sc {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.hr::before {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 80px;
+  background: #00ff37;
+  border-radius: 6px 6px 0 0;
+  z-index: 10;
+}
+
+.mn::before {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 90px;
+  background: #ffffff;
+  border-radius: 6px 6px 0 0;
+  z-index: 11;
+}
+
+.sc::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 150px;
+  background: #70efde;
+  border-radius: 6px 6px 0 0;
+  z-index: 12;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  color: rgb(216, 56, 56);
+  font-size: 1rem;
+  padding: 5px;
+  line-height: 3vh;
+  margin-top: 20px;
+}
+
+/* FOOTER LINKS */
+footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* RIGHT SIDE - TIMEZONE BUTTONS */
+.b2 {
+  width: 49%;
+  height: 100%;
+  background: #ffffff;
+  border: 18px solid rgb(2, 2, 130);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* vertical center */
+  align-items: center;      /* horizontal center */
+  box-sizing: border-box;
+  overflow: hidden;         /* prevent scroll */
+}
+
+/* Heading */
+.b2 h2 {
+  font-size: 80px;
+  font-weight: 400;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  top: 10px;
+  margin-bottom: 120px;      /* spacing below heading */
+}
+
+/* Button container */
+.timezone-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Button styling */
+.time-btn {
+  background: rgba(2, 2, 130, 0.1);
+  border: 2px solid rgb(2, 2, 130);
+  color: rgb(2, 2, 130);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  backdrop-filter: blur(10px);
+}
+
+.time-btn:hover {
+  background: rgb(2, 2, 130);
+  color: white;
+  box-shadow: 0 0 15px rgba(2, 2, 130, 0.5);
+  transform: translateY(-3px);
+}
+
+.time-btn.active {
+  background: rgb(2, 2, 130);
+  color: white;
+  box-shadow: 0 0 20px rgba(2, 2, 130, 0.7);
 }

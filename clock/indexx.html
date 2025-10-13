@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Clock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="box">
+    <!-- LEFT: CLOCK -->
+    <div class="b1">
+      <div class="clock">
+        <div class="hour"><div class="hr" id="hr"></div></div>
+        <div class="min"><div class="mn" id="mn"></div></div>
+        <div class="sec"><div class="sc" id="sc"></div></div>
+      </div>
+      <footer>
+        <p>&#x3c;&#47;&#x3e; with ❤️ by
+          <a href="">Ak</a><br>
+        </p>
+      </footer>
+    </div>
+
+   <div class="b2">
+  <h2 id="country">India</h2>
+  <div class="timezone-buttons">
+    <button class="time-btn active" onclick="setZone('Asia/Kolkata', this)">🇮🇳 India</button>
+    <button class="time-btn" onclick="setZone('America/New_York', this)">🇺🇸 USA</button>
+    <button class="time-btn" onclick="setZone('Asia/Tokyo', this)">🇯🇵 Japan</button>
+    <button class="time-btn" onclick="setZone('Europe/London', this)">🇬🇧 UK</button>
+  </div>
+</div>
+
+
+</div>
+
+  </div>
+
+  <script src="scriptc.js"></script>
+</body>
+</html>
